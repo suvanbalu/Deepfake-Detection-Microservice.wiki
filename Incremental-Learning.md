@@ -92,6 +92,7 @@ python incremental_training.py config/incremental_training/config.json logs/incr
 This script is a comprehensive tool for incrementally training machine learning models, with a focus on flexibility and configurability to adapt to various datasets and training requirements.
 
 ---
+## Incremental Train Runner
 
 This Python script,`training/incremental_train_runner.py`, is designed to automate the process of running training jobs for deep learning models across multiple datasets. It dynamically generates configuration files for each dataset and invokes a specified training script for each configuration. This approach is particularly useful when dealing with multiple subsets of data or when aiming to train models incrementally with different parameters.
 
