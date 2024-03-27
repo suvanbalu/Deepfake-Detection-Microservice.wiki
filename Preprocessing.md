@@ -54,38 +54,3 @@ python preprocesssing/face_extract.py config/face_extraction/config.json
 
 This configuration dictates how the script processes media, including where it looks for data, how it extracts frames or faces, and where it saves the results. By modifying these parameters, users can customize the face extraction process to suit their specific requirements for deepfake detection or any other application necessitating face extraction from multimedia content.
 
----
-# Utils
-The Python code, located at `preprocessing/utils.py` includes two functions, `load_metadata` and `convert_json_csv`, aimed at loading and converting multimedia metadata. These functions facilitate handling metadata in either JSON or CSV formats, commonly used in datasets for machine learning and data processing tasks, especially in the context of video and image analysis.
-
-## `load_metadata(metadata_dir, metadata_type="json")`
-
-This function loads metadata from a specified directory (`metadata_dir`) and returns it in the form of a Python dictionary. It supports both JSON and CSV formats, which can be specified using the `metadata_type` parameter.
-
-### Parameters:
-- **`metadata_dir`** (str): The directory path where the metadata file (`metadata.json` or `metadata.csv`) is located.
-- **`metadata_type`** (str, optional): The format of the metadata file. It can be either `"json"` or `"csv"`. The default value is `"json"`.
-
-### Returns:
-- **dict**: A dictionary where each key-value pair corresponds to a filename and its associated label. For JSON files, labels are extracted directly from the `"label"` field within each item.
-
-### Example Usage:
-```python
-metadata = load_metadata('/path/to/directory', metadata_type='csv')
-```
-
-## `convert_json_csv(metadata_path)`
-
-This function converts a metadata file from JSON format to a Pandas DataFrame, structured in a way that is equivalent to a CSV. This can be particularly useful for analysis and manipulation using Pandas' extensive set of data processing features.
-
-### Parameters:
-- **`metadata_path`** (str): The file path of the metadata JSON file to be converted.
-
-### Returns:
-- **Pandas DataFrame**: A DataFrame where each row corresponds to a record in the original JSON file. The DataFrame has columns for filenames and their respective labels, along with any other data that was present in the JSON structure.
-
-### Example Usage:
-```python
-df = convert_json_csv('/path/to/metadata.json')
-```
-
