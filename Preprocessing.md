@@ -27,6 +27,11 @@ The script operates based on a configuration file specified by the user. This JS
     - **`margin`**: The margin to add around detected faces before extraction, to ensure the entire face is captured.
 - **`resize`**: Specifies the size to which extracted faces should be resized. If set to 0, faces are saved in their original size.
 
+### Example Usage:
+```shell
+python preprocesssing/face_extract.py config/face_extraction/config.json
+```
+
 ## Example Configuration JSON
 
 ```json
