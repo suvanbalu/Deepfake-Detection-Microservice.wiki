@@ -10,7 +10,7 @@ Key functionalities include:
 - Resizing and saving extracted faces.
 - Organizing output into directories based on media labels.
 
-### Configuration File Parameters
+#### Configuration File Parameters
 
 The script operates based on a configuration file specified by the user. This JSON configuration file should contain the following key parameters:
 
@@ -27,7 +27,7 @@ The script operates based on a configuration file specified by the user. This JS
     - **`margin`**: The margin to add around detected faces before extraction, to ensure the entire face is captured.
 - **`resize`**: Specifies the size to which extracted faces should be resized. If set to 0, faces are saved in their original size.
 
-### Example Configuration JSON
+#### Example Configuration JSON
 
 ```json
 {
@@ -53,7 +53,7 @@ This configuration dictates how the script processes media, including where it l
 
 The Python code, located at `preprocessing/utils.py` includes two functions, `load_metadata` and `convert_json_csv`, aimed at loading and converting multimedia metadata. These functions facilitate handling metadata in either JSON or CSV formats, commonly used in datasets for machine learning and data processing tasks, especially in the context of video and image analysis.
 
-### `load_metadata(metadata_dir, metadata_type="json")`
+#### `load_metadata(metadata_dir, metadata_type="json")`
 
 This function loads metadata from a specified directory (`metadata_dir`) and returns it in the form of a Python dictionary. It supports both JSON and CSV formats, which can be specified using the `metadata_type` parameter.
 
@@ -69,7 +69,7 @@ This function loads metadata from a specified directory (`metadata_dir`) and ret
 metadata = load_metadata('/path/to/directory', metadata_type='csv')
 ```
 
-### `convert_json_csv(metadata_path)`
+#### `convert_json_csv(metadata_path)`
 
 This function converts a metadata file from JSON format to a Pandas DataFrame, structured in a way that is equivalent to a CSV. This can be particularly useful for analysis and manipulation using Pandas' extensive set of data processing features.
 
