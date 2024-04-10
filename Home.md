@@ -11,6 +11,15 @@ This repository houses a cutting-edge microservice designed to identify and flag
 - **Examples**: Sample requests and responses, showcasing the microservice in action.
 - **Tests**: A suite of automated tests to ensure the service's reliability and accuracy.
 
+## Contents
+1. [Dataset](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Dataset)  
+2. [Preprocessing](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Preprocessing)  
+3. [New Model Training](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Model-Training)  
+4. [Incremental Training / Training Existing Model with new Data](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Incremental-Learning) 
+5. [Utility Functions](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Utils)
+6. [Containerization](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Container) 
+7. [Running the Flask Server](
+
 ## Features
 
 - **High Accuracy**: Utilizes state-of-the-art deep learning models trained on extensive datasets to detect deepfakes with high precision.
