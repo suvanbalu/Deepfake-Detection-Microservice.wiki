@@ -88,4 +88,4 @@ These results validate the model's effectiveness in accurately detecting deepfak
 
 ## Conclusion
 
-The statistical analysis and test outcomes underscore the robustness and reliability of our deepfake detection model. Through meticulous hyperparameter tuning and targeted training strategies,
+The statistical analysis and test outcomes underscore the robustness and reliability of our deepfake detection model. Through meticulous hyperparameter tuning and targeted training strategies, we have achieved significant accuracy and precision in identifying deepfake videos, positioning this model as a potent tool in the ongoing effort to combat digital misinformation
