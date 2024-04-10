@@ -73,7 +73,7 @@ Below is the configuration file used during the model's training process, specif
 
 ## Model Deployment
 
-The final model is available for download at [insert drive link]. Please place the downloaded model in the path `models/deepfake_detection_models/faces_trained_model.h5` to ensure the server runs correctly.
+The final model is available for download (here)[https://drive.google.com/file/d/1IPYlxYqiQ92cgLi7DAdkQUkfecjd8jX6/view?usp=sharing]. Please place the downloaded model in the path `models/deepfake_detection_models/faces_trained_model.h5` to ensure the server runs correctly.
 
 ## Additional Resources
 
