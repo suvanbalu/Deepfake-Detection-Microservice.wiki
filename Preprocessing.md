@@ -5,8 +5,8 @@ The Python script, located at `preprocessing/face_extract.py`, is designed for e
 Key functionalities include:
 - Loading configuration from a JSON file.
 - Setting up logging for tracking the process.
-- Extracting frames from videos uniformly or randomly.
-- Detecting faces using either MTCNN or SSD models.
+- Extracting frames from videos **uniformly or randomly**.
+- Detecting faces using either **MTCNN or SSD models**.
 - Resizing and saving extracted faces.
 - Organizing output into directories based on media labels.
 
