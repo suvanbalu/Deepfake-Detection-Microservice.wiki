@@ -13,12 +13,15 @@ This repository houses a cutting-edge microservice designed to identify and flag
 
 ## Contents
 1. [Dataset](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Dataset)  
-2. [Preprocessing](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Preprocessing)  
-3. [New Model Training](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Model-Training)  
-4. [Incremental Training / Training Existing Model with new Data](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Incremental-Learning) 
-5. [Utility Functions](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Utils)
-6. [Containerization](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Container) 
-7. [Running the Flask Server](
+2. [Overview of Model](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Overview-of-Model)
+3. [Preprocessing](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Preprocessing)  
+4. [New Model Training](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Model-Training)  
+5. [Incremental Training / Training Existing Model with new Data](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Incremental-Learning) 
+6. [Utility Functions](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Utils)
+7. [Containerization](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Container) 
+8. [Running the Flask Server](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Flask-App)
+9. [Stats and Results](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Stats-and-Results)
+10. [How to host the service in GCP](https://github.com/suvanbalu/Deepfake-Detection-Microservice/wiki/Hosting-the-Microservice-with-Google-Cloud-Platform)
 
 ## Features
 
