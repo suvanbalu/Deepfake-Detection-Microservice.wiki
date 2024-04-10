@@ -1,28 +1,31 @@
-# Description of the `app.py`:
+# Deepfake Detection API
 
-`app.py` Flask application is designed to detect deepfakes in both videos and images using a pre-trained deep learning model. It supports two primary functionalities accessible via HTTP POST requests:
+The `app.py` Flask application offers a sophisticated solution for identifying deepfake content within both video and image files. Leveraging a pre-trained deep learning model, this API supports robust detection mechanisms accessible via HTTP POST requests:
+
+## Features
 
 1. **Deepfake Detection in Videos (`/detect_deepfake_video`)**:
-   - Users can upload a video file to this endpoint.
-   - The video is temporarily saved, and a specified number of frames are randomly selected.
-   - Faces are extracted from these frames using the MTCNN detector, preprocessed, and passed to the deep learning model for prediction.
-   - The application then interprets the model's predictions, deletes the temporary video file, and responds with the prediction results (real or fake) along with the associated probabilities.
+   - Users upload a video file for analysis.
+   - The application selects a specified number of frames at random for examination.
+   - It incorporates an improved face detection mechanism with the option to use either MTCNN or SSD models, enhancing the versatility and accuracy of face extraction from video frames.
+   - These faces are then preprocessed according to the EfficientNet model requirements and analyzed to predict the likelihood of deepfake content.
+   - The service concludes by offering a JSON response that details the predictions for each detected face, including the decision (real or fake) and associated confidence scores, after which the temporary video file is deleted.
 
 2. **Deepfake Detection in Images (`/detect_deepfake_image`)**:
-   - Users can upload an image file to this endpoint.
-   - The image is temporarily saved, and an option is provided to detect faces using MTCNN before prediction.
-   - The selected area (whole image or detected face) is preprocessed and evaluated by the model.
-   - Similar to video processing, the application responds with the model's prediction and probability, then deletes the temporary image file.
+   - Users submit an image file for detection purposes.
+   - The image undergoes temporary storage with an optional face detection step, where users can choose between MTCNN or SSD methods for face extraction.
+   - The specified region (the whole image or the detected face) is then preprocessed and evaluated by the model.
+   - The prediction output mirrors that of video processing, providing a prediction alongside probability scores, before the temporary image file is removed.
 
-The application uses CORS (Cross-Origin Resource Sharing) to allow requests from web applications hosted on different origins, enhancing its compatibility with web-based clients.
+## Additional Features
 
-## Sample Postman Collection
-Our Postman collection to test the service can be found [Here](https://github.com/suvanbalu/Deepfake-Detection-Microservice/blob/main/postman-collection.json)
-## Additional Details:
-- **Model Loading**: At startup, the application loads a TensorFlow Keras model from a specified path. This model is used for all incoming prediction requests.
-- **Frame Extraction and Face Detection**: For video analysis, frames are randomly selected and processed to detect faces. This step aims to reduce computational load and focus the model's attention on relevant portions of the video.
-- **Preprocessing**: Both for videos and images, preprocessing conforms to the requirements of the loaded EfficientNet model, including resizing and normalization.
-- **Prediction**: The core functionality where the preprocessed inputs are fed into the model to determine the likelihood of being a deepfake.
-- **Response**: For both endpoints, the application constructs a JSON response containing the prediction ("Real" or "Fake") and the probability score, providing clients with both a binary decision and a measure of confidence.
+- **Improved Face Detection**: The application now supports SSD (Single Shot MultiBox Detector) in addition to MTCNN for face detection, offering users a choice based on their preference for speed or accuracy.
+- **Model Loading and Efficiency**: At launch, the API loads a TensorFlow Keras model from a defined path for subsequent predictions, ensuring quick and efficient processing.
+- **Flexible Face Detection Options**: For both videos and images, the API allows choosing between MTCNN and SSD models for face detection, accommodating various use cases and performance considerations.
+- **Preprocessing and Prediction**: Adhering to the EfficientNet model's preprocessing standards, the application ensures optimal input quality for predictions, maintaining its core functionality in determining the presence of deepfake content.
+- **CORS Support**: Enhanced with CORS (Cross-Origin Resource Sharing), the API ensures compatibility with web-based clients from different origins, facilitating broader application use.
 
-This application serves as a practical tool for automatically detecting deepfake content, offering an accessible API for integrating deepfake detection capabilities into various digital platforms.
+## Testing with Postman
+A Postman collection to explore the API's functionality is available [Here](https://github.com/suvanbalu/Deepfake-Detection-Microservice/blob/main/postman-collection.json).
+
+This application stands as a valuable tool for the automatic detection of deepfake media, providing an accessible and efficient API for integrating deepfake detection into diverse digital environments.
