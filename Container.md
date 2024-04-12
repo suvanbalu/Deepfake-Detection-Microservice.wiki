@@ -23,7 +23,7 @@ To run the containerized Flask application for deepfake detection  using Docker,
 Navigate to the directory containing your `Dockerfile` and execute the following command to build the Docker image:
 
 ```sh
-docker build -t deepfake-detection-app .
+docker build -t deepfake-detection .
 ```
 
 This command creates a Docker image named `deepfake-detection-app` based on the instructions in your `Dockerfile`.
@@ -33,7 +33,7 @@ This command creates a Docker image named `deepfake-detection-app` based on the 
 Once the image is built, start the container with:
 
 ```sh
-docker run -p 5000:5000 deepfake-detection-app
+docker run -p 5000:5000 deepfake-detection
 ```
 
 This command runs the container in the background, mapping port 5000 of the container to port 5000 on the host. This mapping allows you to access the Flask application from your local machine.
