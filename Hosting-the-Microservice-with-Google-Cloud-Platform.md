@@ -72,9 +72,12 @@ docker push gcr.io/YourGoogleProjectID/deepfake-detection:latest
 5. Customize the system requirements as per your application needs (e.g., memory, CPU).
 6. Click "Deploy."
 
+![image](https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/3806ef3b-bbee-45b6-adf3-30a72b003b03)
+
 ## Step 9: Access Your Service
 
 After deployment, the hosted backend URL will be available in the Cloud Run service dashboard. You can use this URL to access your application hosted on Google Cloud.
+![image](https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/85a9fd59-17ee-465b-a089-c56db5c4dd79)
 
 ## Conclusion
 
