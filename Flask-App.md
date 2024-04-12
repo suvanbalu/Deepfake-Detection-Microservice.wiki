@@ -43,7 +43,7 @@ python app.py
 
 ```bash
 curl -X POST \
-  http://localhost:5000/detect_deepfake_video \
+  http://localhost:8080/detect_deepfake_video \
   -F 'video=@/path/to/video.mp4' \
   -F 'num_frames=5' \
   -F 'face_detection_method=MTCNN'
@@ -53,7 +53,7 @@ curl -X POST \
 
 ```bash
 curl -X POST \
-  http://localhost:5000/detect_deepfake_image \
+  http://localhost:8080/detect_deepfake_image \
   -F 'image=@/path/to/image.jpg' \
   -F 'face_detection=1' \
   -F 'face_detection_method=SSD'
