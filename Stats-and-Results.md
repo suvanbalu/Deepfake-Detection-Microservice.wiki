@@ -77,6 +77,18 @@ Our model was evaluated on the test dataset using two approaches:
 | Balanced Fake-to-Real Ratio (1.5:1) | 86.38%   | 84.75%    | 94.27% | 74.56%             |
 | Whole Test Dataset              | 90.87%   | 95.40%    | 93.76% | 74.56%             |
 
+### Confusion Matrix
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/24aac56f-30bc-4940-9cdc-cf7ca09909eb" alt="CM 1" width="500"/>
+    </td>
+    <td>
+      <img src="https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/0d4f6254-ac53-47dd-a3fc-fabce8e417e5" alt="CM 2" width="500"/>
+    </td>
+  </tr>
+</table>
+
 These results validate the model's effectiveness in accurately detecting deepfake content under varied test conditions.
 
 ## Conclusion
