@@ -79,6 +79,9 @@ docker push gcr.io/YourGoogleProjectID/deepfake-detection:latest
 After deployment, the hosted backend URL will be available in the Cloud Run service dashboard. You can use this URL to access your application hosted on Google Cloud.
 ![image](https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/85a9fd59-17ee-465b-a089-c56db5c4dd79)
 
-## Conclusion
+## References
 
-By following these steps, you will successfully deploy the backend of the Deepfake Detection application on Google Cloud, leveraging the power and scalability of cloud computing to enhance the accessibility and efficiency of your service.
+[Deploy a Flask app with Docker, Google Cloud Run, and Cloud SQL for PostgreSQL database](https://blog.devgenius.io/deploy-a-flask-app-with-docker-google-cloud-run-and-cloud-sql-for-postgresql-6dc9e7f4c434)  
+[Building a Flask App using Docker and Deploy to Google Cloud Run.](https://medium.com/google-developer-experts/building-a-flask-app-using-docker-and-deploy-to-google-cloud-run-8f311ad36040)  
+[Install and configure Google Cloud CLI](https://help.okta.com/oag/en-us/content/topics/access-gateway/deploy-gcp-cli.htm)  
+
