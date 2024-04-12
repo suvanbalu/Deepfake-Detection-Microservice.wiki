@@ -1,1 +1,81 @@
-To be added
+# Hosting Backend on Google Cloud
+
+This guide provides step-by-step instructions on how to deploy the backend of the Deepfake Detection application using Google Cloud services. The deployment process involves setting up a Docker container and using Google Cloud Run for hosting.
+
+## Prerequisites
+
+- Google Cloud account
+- Google Cloud SDK installed on your machine
+- Docker installed on your machine
+
+## Step 1: Install Google Cloud SDK
+
+Download and install the Google Cloud SDK from the official page to interact with Google Cloud resources directly from your local machine.
+
+[Google Cloud SDK Installation Guide](https://cloud.google.com/sdk/docs/install)
+
+## Step 2: Prepare Your Application
+
+Ensure your project is ready to be containerized with Docker. Navigate to your project directory where your Dockerfile is located.
+
+## Step 3: Build Docker Image
+
+Create a Docker image of the Deepfake Detection application using the following command:
+
+```bash
+docker build -t deepfake-detection .
+```
+
+## Step 4: Run Docker Container Locally
+
+To test your Docker container locally, run:
+
+```bash
+docker run -p 5000:5000 deepfake-detection
+```
+
+This command will start your application locally on port 5000.
+
+## Step 5: Configure Google Cloud SDK
+
+Set your Google Cloud project ID:
+
+```bash
+gcloud config set project YourGoogleProjectID
+```
+
+Replace `YourGoogleProjectID` with your actual Google Cloud project ID.
+
+## Step 6: Enable Required Google Services
+
+Enable the Google Container Registry service:
+
+```bash
+gcloud services enable containerregistry.googleapis.com
+```
+
+## Step 7: Tag and Push Docker Image
+
+Tag your Docker image and push it to Google Container Registry:
+
+```bash
+docker tag deepfake-detection:latest gcr.io/YourGoogleProjectID/deepfake-detection:latest
+docker push gcr.io/YourGoogleProjectID/deepfake-detection:latest
+```
+
+## Step 8: Deploy on Google Cloud Run
+
+1. Go to the Google Cloud Console.
+2. Navigate to Cloud Run under your project.
+3. Click "Create Service."
+4. Choose the Docker image you uploaded to Artifact Registry.
+5. Customize the system requirements as per your application needs (e.g., memory, CPU).
+6. Click "Deploy."
+
+## Step 9: Access Your Service
+
+After deployment, the hosted backend URL will be available in the Cloud Run service dashboard. You can use this URL to access your application hosted on Google Cloud.
+
+## Conclusion
+
+By following these steps, you will successfully deploy the backend of the Deepfake Detection application on Google Cloud, leveraging the power and scalability of cloud computing to enhance the accessibility and efficiency of your service.
