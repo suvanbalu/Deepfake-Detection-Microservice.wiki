@@ -74,17 +74,17 @@ Our model was evaluated on the test dataset using two approaches:
 
 | Approach                        | Accuracy | Precision | Recall | True Negative Rate |
 |---------------------------------|----------|-----------|--------|--------------------|
-| Balanced Fake-to-Real Ratio (1.5:1) | 86.38%   | 84.75%    | 94.27% | 74.56%             |
-| Whole Test Dataset              | 90.87%   | 95.40%    | 93.76% | 74.56%             |
+| Balanced Fake-to-Real Ratio (1.5:1) | 80.82%   | 80.97%    | 88.93% | 68.66%             |
+| Whole Test Dataset              | 83.71%   | 94.03%    | 86.34% | 68.66%             |
 
 ### Confusion Matrix
 <table>
   <tr>
     <td>
-      <img src="https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/24aac56f-30bc-4940-9cdc-cf7ca09909eb" alt="CM 1" width="500"/>
+      <img src="https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/91780e93-ef05-4a47-8b33-935a86fe1e4c" alt="CM 1" width="500"/>
     </td>
     <td>
-      <img src="https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/0d4f6254-ac53-47dd-a3fc-fabce8e417e5" alt="CM 2" width="500"/>
+      <img src="https://github.com/suvanbalu/Deepfake-Detection-Microservice/assets/46626983/15008553-522a-43c3-8665-c57d803e8d7f" alt="CM 2" width="500"/>
     </td>
   </tr>
 </table>
@@ -94,3 +94,4 @@ These results validate the model's effectiveness in accurately detecting deepfak
 ## Conclusion
 
 The statistical analysis and test outcomes underscore the robustness and reliability of our deepfake detection model. Through meticulous hyperparameter tuning and targeted training strategies, we have achieved significant accuracy and precision in identifying deepfake videos, positioning this model as a potent tool in the ongoing effort to combat digital misinformation
+
