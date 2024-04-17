@@ -4,6 +4,7 @@ This document provides a comprehensive overview of the performance and statistic
 
 ## General Hyperparameter Dataset Statistics
 
+- **Total Models Trained:** 270
 - **Total Fake Images:** 3,000
 - **Total Real Images:** 2,000
 - **Data Size Before Augmentation:** 5,000 images
@@ -66,7 +67,7 @@ The hyperparameter tuning focused on exploring various configurations of Efficie
 - **Total Time Taken:** 7742.69 mins (~5.3 days)
 - **Maximum Time Taken by a Model:** 85.39 mins
 - **Minimum Time Taken by a Model:** 1.86 mins
-- **Average Time Taken:** 28.68 mins
+- **Average Time Taken:** 28.68 mins  
 
 ## Test Dataset Evaluation
 
